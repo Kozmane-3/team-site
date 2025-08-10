@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Команда «Спорт»</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="light">
+  <header>
+    <h1>Команда «Тудротс» ⚽</h1>
+    <nav>
+      <button onclick="location.href='#schedule'">Матчи</button>
+      <button onclick="location.href='#players'">Игроки</button>
+      <button onclick="location.href='#contact'">Контакты</button>
+      <button id="theme-toggle">🌗</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero">
+      <img src="img/team-photo.jpg" alt="Фото команды">
+      <p>Добро пожаловать на официальный сайт нашей спортивной команды!</p>
+    </section>
+
+    <section id="schedule">
+      <h2>Расписание матчей</h2>
+      <ul>
+        <li>12 августа — Команда А vs Команда «Тудротс»</li>
+        <li>19 августа — Команда «Тудротс» vs Команда B</li>
+        <li>26 августа — Команда C vs Команда «Тудротс»</li>
+      </ul>
+    </section>
+
+    <section id="players">
+      <h2>Состав команды</h2>
+      <div class="player-list">
+        <div class="player">Иван Петров — Нападающий</div>
+        <div class="player">Алексей Смирнов — Вратарь</div>
+        <div class="player">Дмитрий Орлов — Защитник</div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Связаться с нами</h2>
+      <form>
+        <input type="text" placeholder="Реда Козман" required>
+        <input type="email" placeholder="kozmanreda2@gmail.com" required>
+        <textarea placeholder="Тудротс" required></textarea>
+        <button type="submit">Отправить</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Команда «Тудротс». Все права защищены.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
